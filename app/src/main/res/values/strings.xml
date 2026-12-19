@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VAULT CHAT</string>
+    <string name="ch_messages">الرسائل</string>
+    <string name="bio_title">VAULT CHAT</string>
+    <string name="bio_cancel">إلغاء</string>
+    <string name="saved_to_downloads">تم الحفظ في التنزيلات</string>
+    <string name="download_failed">فشل التنزيل</string>
+    <string name="ok">حسناً</string>
+    <string name="cancel">إلغاء</string>
+    <string name="allow_install">اسمح بتثبيت التطبيقات من هذا المصدر ثم أعد المحاولة</string>
+    <string name="apk_rejected">ملف التحديث غير صالح أو غير موقّع بنفس مفتاح التطبيق</string>
+    <string name="ch_calls">المكالمات</string>
+</resources>

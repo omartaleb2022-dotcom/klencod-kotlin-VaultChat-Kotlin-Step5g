@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Skyline Birds</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="hud"><div id="sc">0</div><div class="cn"><i class="coin"></i><b id="cn">0</b></div></div>
+  <div id="hint" data-t="hint"></div>
+
+  <div class="ov" id="menu">
+    <div class="mt">
+      <div class="logo">Skyline<span>Birds</span></div>
+      <div class="best"><span data-t="best"></span>: <b id="best">0</b></div>
+    </div>
+    <div class="mb">
+      <button class="btn" id="pl" data-t="play"></button>
+      <div class="mr">
+        <button class="btn glass" id="b1" data-t="shopB"></button>
+        <button class="btn glass" id="p1" data-t="shopP"></button>
+        <button class="btn glass" id="st1" data-t="settings"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="ov" id="over">
+    <div class="panel">
+      <div class="lbl" data-t="over"></div>
+      <div class="big" id="rs">0</div>
+      <div class="row"><span data-t="best"></span> <b id="rb">0</b></div>
+      <div class="row"><i class="coin"></i><b id="rc">0</b></div>
+    </div>
+    <button class="btn" id="rv" data-t="revive"></button>
+    <button class="btn glass" id="ag" data-t="restart"></button>
+    <button class="btn glass" id="mn" data-t="home"></button>
+  </div>
+
+  <div class="ov" id="set">
+    <div class="panel"><div class="lbl" data-t="settings"></div><div class="row" data-t="lang"></div></div>
+    <button class="btn" data-l="ar">العربية</button>
+    <button class="btn glass" data-l="en">English</button>
+    <button class="btn glass" data-l="zh">中文</button>
+    <button class="btn glass" id="mu"></button>
+    <button class="btn glass" id="sb" data-t="back"></button>
+  </div>
+
+
+  <div id="shop">
+    <div class="sh"><h2 id="stt"></h2><div class="cn"><i class="coin"></i><b id="scn">0</b></div></div>
+    <div id="nx"></div>
+    <div id="grid"></div>
+    <button class="btn" id="cl" data-t="back"></button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
